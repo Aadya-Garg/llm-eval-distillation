@@ -1,11 +1,9 @@
 # llm-eval-distillation
 © 2026 Aadya Garg. All rights reserved.
 
-# LLM Evaluation Framework & Knowledge Distillation — Clinical Documentation
-
 When an LLM is deployed for a real customer, the hardest question is often not which model is strongest, but what "good" means to that customer. Their preferences are rarely written down as a spec. They're scattered across the prompts they send: what they repeat, what they forbid, what they emphasise. Before we can choose a model or train one, we have to turn those signals into criteria we can measure.
 
-This project does that for **clinical note generation**, with no reference notes and no labels: only the prompts.
+This project does that for clinical note generation, with no reference notes and no labels: only the prompts.
 
 - **Infer** what matters from the prompts' own instructions. Above all: never invent clinical facts.
 - **Measure** it with three LLM-as-judge evaluators, validated before their scores are trusted.
